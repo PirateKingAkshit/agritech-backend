@@ -11,7 +11,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
-.env
 
 # uploads
 uploads/
@@ -24,7 +23,6 @@ googleCred/
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
 *.sublime-workspace
 *.sublime-project
@@ -42,3 +40,7 @@ coverage/
 
 #firebase-key
 config/serviceAccountKey.json
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
